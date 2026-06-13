@@ -1,0 +1,164 @@
+/* 
+   paleta de colores
+ */
+:root {
+    --primary: #1e40af;
+    --primary-hover: #1d4ed8;
+    --dark: #1f2937;
+    --light: #f3f4f6;
+    --white: #ffffff;
+    --gray: #6b7280;
+    --border: #d1d5db;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f4f6;
+    color: #1e293b;
+    margin: 0;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* 
+   Cabecera
+ */
+
+#title-sect{
+
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#title-sect h1{
+    font-size: 2rem;
+    color: #1e293b;
+    margin: 0;
+    font-weight: 700;
+}
+
+#title-sect p{
+    margin-top: 8px;
+    color: #64748b;
+    font-size: 1rem;
+}
+#title-sect{
+    text-align: center;
+    background: #e2e8f0;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.proj-desc{
+    text-align: center;
+}
+
+/* 
+   Titulo principal
+*/
+
+h2{
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+/*
+   ACA style botonera de las tablas
+*/
+
+ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 0;
+    margin: 0 auto 40px auto;
+    max-width: 1200px;
+    font-style: normal;
+}
+
+ul li{
+    margin: 0;
+}
+
+ul li a{
+    display: block;
+    text-decoration: none;
+    color: #1e293b;
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: 600;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    transition: all 0.25s ease;
+}
+
+ul li a:hover{
+    background-color: #2563eb;
+    color: white;
+    border-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* 
+   HEHEHE por aca seria style de la tabla
+ */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+table caption{
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #1e293b;
+    padding: 15px;
+    background-color: #e2e8f0;
+}
+
+table,
+td,
+th{
+    border: 1px solid #cbd5e1;
+}
+
+th{
+    background-color: #334155;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td{
+    padding: 10px;
+    color: #374151;
+}
+
+tr:nth-child(even){
+    background-color: #f8fafc;
+}
+
+tr:hover{
+    background-color: #dbeafe;
+}
+
+/* 
+   Otros
+*/
+
+abbr{
+    cursor: help;
+}
+
+a{
+    color: inherit;
+}
